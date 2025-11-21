@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Koleksi Buku</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <header>
+      <h1>Koleksi Buku</h1>
+      <nav>
+        <ul>
+          <li><a href="index.html">Beranda</a></li>
+          <li><a href="koleksi.html" class="active">Koleksi</a></li>
+          <li><a href="detail.html">Detail Buku</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <h2>Daftar Buku</h2>
+
+      <input type="text" id="searchInput" placeholder="Cari buku..." />
+
+      <div id="bookList" class="book-grid">
+        <div class="book-card">
+          <img src="img/sample.jpg" alt="Buku 1" />
+          <h3>Buku Pemrograman C++</h3>
+        </div>
+
+        <div class="book-card">
+          <img src="img/sample.jpg" alt="Buku 2" />
+          <h3>Pemrograman Dasar</h3>
+        </div>
+
+        <div class="book-card">
+          <img src="img/sample.jpg" alt="Buku 3" />
+          <h3>Algoritma & Struktur Data</h3>
+        </div>
+      </div>
+    </main>
+
+    <footer>
+      <p>&copy; 2025 Koleksi Buku.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
